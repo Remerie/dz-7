@@ -2,7 +2,6 @@
 
 Цель: написать автоматические тесты с unittest и pytest, применить параметризацию, фикстуру, mock и TDD, измерить покрытие кода.
 
-Условие: [dz-7.md](https://github.com/Kulikova-A18/python-iu8-13M-2026-2027/blob/main/dz-7.md).
 
 ## Запуск
 
