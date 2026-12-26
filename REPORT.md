@@ -4,7 +4,6 @@
 
 Освоить модульное тестирование с помощью `unittest` и `pytest`, параметризацию, фикстуры, подмену зависимостей, разработку методом TDD и измерение покрытия исходного кода тестами.
 
-**Условие задания:** [dz-7.md](https://github.com/Kulikova-A18/python-iu8-13M-2026-2027/blob/main/dz-7.md).
 
 ## 2. Ход выполнения
 
@@ -35,7 +34,8 @@ python -m unittest discover -s tests -p test_unittest.py -v
 
 Все пять тестов функции `is_palindrome` пройдены успешно.
 
-![Результаты unittest](screenshots/01_unittest.png)
+<img width="1250" height="442" alt="image" src="https://github.com/user-attachments/assets/baa261ca-d810-4fb7-bea4-5c5377a1334e" />
+
 
 ### 3.2. pytest
 
@@ -45,7 +45,8 @@ python -m pytest -q tests/test_pytest.py
 
 Все 20 тестовых случаев из файла `test_pytest.py` пройдены успешно.
 
-![Результаты pytest](screenshots/02_pytest.png)
+<img width="1250" height="200" alt="image" src="https://github.com/user-attachments/assets/ecc317d1-47b9-4cab-836b-b9d74176c83e" />
+
 
 ### 3.3. Покрытие кода
 
@@ -53,7 +54,8 @@ python -m pytest -q tests/test_pytest.py
 python -m pytest -q --cov=text_utils --cov-report=term-missing --cov-fail-under=90
 ```
 
-![Результаты pytest-cov](screenshots/03_coverage.png)
+<img width="1250" height="443" alt="image" src="https://github.com/user-attachments/assets/20100f15-4235-4e25-b0bb-0714009327b2" />
+
 
 | Показатель | Результат |
 |---|---:|
@@ -85,7 +87,8 @@ python -m pytest -q -k capitalize_words --tb=line
 
 В результате получено ожидаемое исключение `AttributeError`: функция отсутствует. Три теста не пройдены.
 
-![Этап Red](screenshots/04_TDD_Red.png)
+<img width="1250" height="601" alt="image" src="https://github.com/user-attachments/assets/e2fa59bd-213f-4ec5-934f-dcd25fbc6979" />
+
 
 ### Green — реализация функции
 
@@ -107,7 +110,8 @@ python -m pytest -q -k capitalize_words
 
 Все три теста пройдены.
 
-![Этап Green](screenshots/05_TDD_Green.png)
+<img width="1250" height="200" alt="image" src="https://github.com/user-attachments/assets/44ab34dd-7e42-4322-b099-99c76301cd7d" />
+
 
 ### Refactor — рефакторинг
 
@@ -122,7 +126,8 @@ def capitalize_words(text: str) -> str:
 
 После повторного запуска все три теста пройдены.
 
-![Этап Refactor](screenshots/06_TDD_Refactor.png)
+<img width="1250" height="200" alt="image" src="https://github.com/user-attachments/assets/8ee2acd3-cbe2-444c-aa04-6fec35cc6e14" />
+
 
 Скриншоты получены из окна просмотра фактического консольного вывода повторных запусков тестов.
 
