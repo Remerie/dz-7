@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /workspace/scratch/6f5d0d9d125a/DZ-7/../.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/6f5d0d9d125a/DZ-7
+plugins: cov-7.1.0
+collecting ... collected 25 items
+
+tests/test_pytest.py::test_palindrome[\u0442\u043e\u043f\u043e\u0442-True] PASSED [  4%]
+tests/test_pytest.py::test_palindrome[\u0410 \u0440\u043e\u0437\u0430 \u0443\u043f\u0430\u043b\u0430 \u043d\u0430 \u043b\u0430\u043f\u0443 \u0410\u0437\u043e\u0440\u0430!-True] PASSED [  8%]
+tests/test_pytest.py::test_palindrome[Python-False] PASSED               [ 12%]
+tests/test_pytest.py::test_palindrome[-True] PASSED                      [ 16%]
+tests/test_pytest.py::test_palindrome[\u0422\u043e\u041f\u043e\u0422-True] PASSED [ 20%]
+tests/test_pytest.py::test_word_count_repeats PASSED                     [ 24%]
+tests/test_pytest.py::test_word_count_case PASSED                        [ 28%]
+tests/test_pytest.py::test_word_count_punctuation PASSED                 [ 32%]
+tests/test_pytest.py::test_word_count_empty PASSED                       [ 36%]
+tests/test_pytest.py::test_word_count_invalid_type PASSED                [ 40%]
+tests/test_pytest.py::test_word_count_sample PASSED                      [ 44%]
+tests/test_pytest.py::test_palindrome_sample PASSED                      [ 48%]
+tests/test_pytest.py::test_greeting[9-\u0414\u043e\u0431\u0440\u043e\u0435 \u0443\u0442\u0440\u043e] PASSED [ 52%]
+tests/test_pytest.py::test_greeting[12-\u0414\u043e\u0431\u0440\u044b\u0439 \u0434\u0435\u043d\u044c] PASSED [ 56%]
+tests/test_pytest.py::test_greeting[18-\u0414\u043e\u0431\u0440\u044b\u0439 \u0432\u0435\u0447\u0435\u0440] PASSED [ 60%]
+tests/test_pytest.py::test_get_quote_success PASSED                      [ 64%]
+tests/test_pytest.py::test_get_quote_error PASSED                        [ 68%]
+tests/test_pytest.py::test_capitalize_words[hello world-Hello World] PASSED [ 72%]
+tests/test_pytest.py::test_capitalize_words[\u043f\u0420\u0418\u0412\u0415\u0422 \u043c\u0418\u0420-\u041f\u0440\u0438\u0432\u0435\u0442 \u041c\u0438\u0440] PASSED [ 76%]
+tests/test_pytest.py::test_capitalize_words[-] PASSED                    [ 80%]
+tests/test_unittest.py::TestPalindrome::test_empty PASSED                [ 84%]
+tests/test_unittest.py::TestPalindrome::test_mixed_case PASSED           [ 88%]
+tests/test_unittest.py::TestPalindrome::test_not_palindrome PASSED       [ 92%]
+tests/test_unittest.py::TestPalindrome::test_palindrome PASSED           [ 96%]
+tests/test_unittest.py::TestPalindrome::test_punctuation_and_spaces PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name            Stmts   Miss  Cover   Missing
+---------------------------------------------
+text_utils.py      27      0   100%
+---------------------------------------------
+TOTAL              27      0   100%
+Required test coverage of 90% reached. Total coverage: 100.00%
+============================== 25 passed in 0.38s ==============================
